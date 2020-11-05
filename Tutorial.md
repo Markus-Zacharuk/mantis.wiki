@@ -54,9 +54,7 @@ Setting the precision dynamically allows for fast prototyping by making the mant
 
 # Subscripts
 
-Use python-style subscripts for lists: list[*from*:*to*:*step*], but note a difference:
-
-    to is inclusive
+Use python-style subscripts for lists: list[*from*:*to*:*step*], but note a difference: to is inclusive.
 
     > l = [0,1,2,3,4,5,6,7,8,9];
     > l[0];
@@ -71,7 +69,7 @@ Use python-style subscripts for lists: list[*from*:*to*:*step*], but note a diff
     > l[1:5:2];
     [1, 3, 5]
     > l[-1:-5:-2];
-    [9, 7, 5]\
+    [9, 7, 5]
 
 Chain subscripts with ",":
 
@@ -87,7 +85,7 @@ Manipulate lists with '=':
     [0, 1, 22, 3, 4, 5, 6, 7, 8, 9]
     > l[2,4] = [222, 444];
     > l;
-    [0, 1, 222, 3, 444, 5, 6, 7, 8, 9]\
+    [0, 1, 222, 3, 444, 5, 6, 7, 8, 9]
 
 Manipulate dictionaries with indexing:
 
@@ -96,7 +94,7 @@ Manipulate dictionaries with indexing:
     {1: [12, 13], 2: 3}
     > d[2]=d;
     > d;
-    {1: [12, 13], 2: {1: [12, 13], 2: 2}}\
+    {1: [12, 13], 2: {1: [12, 13], 2: 2}}
 
 # Functions and Control-Flow
 
@@ -107,7 +105,7 @@ Functions can be defined by simple operations:
     5
     > mean(x, y) = (flt(x) + flt(y)) / 2.;
     > mean(10,20);
-    15\
+    15
 
 A for-loop works like a C-loop, but with less brackets: for init; comparison; end {...}. Let's see a loop, that prints the numbers 1 to 10 (don't execute yet):
 
@@ -133,6 +131,11 @@ If statements have the form: if *condition*: *evaluation* elif *condition*: *eva
 
     > faculty(x) = if x == 1: return x elif x < 1: return -1 else: return faculty(x-1) * x 123 
 Let's create the faculty function as a more elaborate example: 
+
+    > faculty(x) = { if x <= 2: return x; result = 2; for i=3; i<=x; i=i+1; { result = result*i;} return result; }
+    > faculty(10);
+    3628800
+    > 10!;
     > faculty(x) = { if x <= 2: return x; result = 2; for i=3; i<=x; i=i+1; { result = result*i;} return result; }
     > faculty(10);
     3628800
