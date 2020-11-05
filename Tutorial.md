@@ -1,5 +1,4 @@
-# Tutorial
-## Built-In Types
+# Built-In Types
 
 Run the program in a terminal and use it as a calculator:
 
@@ -53,7 +52,7 @@ set_output_precisiond(..) sopd(..) | Set the precision of printing floats to .. 
 It's good to remember sp, spd, gp, sop, sopd.
 Setting the precision dynamically allows for fast prototyping by making the mantissa small.
 
-## Subscripts
+# Subscripts
 
 Use python-style subscripts for lists: list[*from*:*to*:*step*], but note a difference:
 
@@ -99,7 +98,7 @@ Manipulate dictionaries with indexing:
     > d;
     {1: [12, 13], 2: {1: [12, 13], 2: 2}}\
 
-## Functions and Control-Flow
+# Functions and Control-Flow
 
 Functions can be defined by simple operations:
 
