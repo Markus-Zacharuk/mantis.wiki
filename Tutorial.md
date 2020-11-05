@@ -131,7 +131,9 @@ Create imperative-style functions with blocks enclosed with '{...}'. Let's put t
 
 If statements have the form: if *condition*: *evaluation* elif *condition*: *evaluation* ... else: *evaluation* ; Note, that *condition* and *evaluation* don't need a ';' but the if-statement does. Example:
 
-    > faculty(x) = if x == 1: return x elif x < 1: return -1 else: return faculty(x-1) * x 123 Let's create the faculty function as a more elaborate example: > faculty(x) = { if x <= 2: return x; result = 2; for i=3; i<=x; i=i+1; { result = result*i;} return result; }
+    > faculty(x) = if x == 1: return x elif x < 1: return -1 else: return faculty(x-1) * x 123 
+Let's create the faculty function as a more elaborate example: 
+    > faculty(x) = { if x <= 2: return x; result = 2; for i=3; i<=x; i=i+1; { result = result*i;} return result; }
     > faculty(10);
     3628800
     > 10!;
